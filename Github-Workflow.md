@@ -1,4 +1,4 @@
-Git Workflow for Pop-a-nola
+Git Workflow for RoF
 ===========================
 Basic principles:
 - Master is always deployable  
@@ -9,10 +9,10 @@ Basic principles:
 - 2 people review and approve the pull request  
 - Approved PR's can be merged with master 
 
-Git Workflow for Pop-a-nola
+Git Workflow for RoF
 ===========================
 
-    $ git clone https://github.com/velvetsnowman/pop-a-nola.git
+    $ git clone https://github.com/Whatapalaver/acebook-ROF.git
 
 You're cloning the main repository - be careful! We're going to enforce a "no committing to master directly" rule, so no committing directly to master, please.
 
@@ -41,7 +41,7 @@ To push it to the remote repository (so don't do git push origin master), run
 
 This will, by default, create a my-awesome-feature branch on the origin repository, ie. the repository on GitHub.
 
-You should now be able to see your branch in https://github.com/velvetsnowman/pop-a-nola.git/branches. 
+You should now be able to see your branch in https://github.com/Whatapalaver/acebook-ROF/branches 
 Click on your branch name. Then, click the "Pull Request" button, either on the top right of the screen, or in the center of the page under the label "Your recently pushed branches:".
 Click the Send Pull request button. Await someone's code review.
 
