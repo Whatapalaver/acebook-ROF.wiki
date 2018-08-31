@@ -16,3 +16,8 @@ Your database migration instructions are not built by default so you need to run
 You can now open your app with the following command:
 - `heroku open`
 
+Heroku and Continuous Integration
+----
+_CI notes can be found [here](https://github.com/Whatapalaver/acebook-ROF/wiki/Travis-and-Continuous-Integration)_
+
+You can link heroku directly with github and set up to automatically rebuild the deployment when a passing commit has been pushed to master.
