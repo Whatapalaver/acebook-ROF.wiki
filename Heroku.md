@@ -21,3 +21,6 @@ Heroku and Continuous Integration
 _CI notes can be found [here](https://github.com/Whatapalaver/acebook-ROF/wiki/Travis-and-Continuous-Integration)_
 
 You can link heroku directly with github and set up to automatically rebuild the deployment when a passing commit has been pushed to master.
+
+Look for the deploy tab on your Heroku dashboard and tick the relevant boxes:
+
