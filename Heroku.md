@@ -24,3 +24,4 @@ You can link heroku directly with github and set up to automatically rebuild the
 
 Look for the deploy tab on your Heroku dashboard and tick the relevant boxes:
 
+![Heroku deployment](http://whatapalaver.co.uk/wp-content/uploads/2018/08/heroku_CI.png)
